@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Entrando no Jira</title>
+    <link rel="shortcut icon" href="icons/Linx_TOTVS_32.png" type="image/png" />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      /* O styles.css fixa a largura do popup; aqui a página ocupa uma aba. */
+      body {
+        width: auto;
+        max-width: 512px;
+        margin: 0 auto;
+        padding: 48px 16px;
+      }
+      html {
+        background: var(--azulescuro);
+      }
+      #status {
+        margin: 0;
+        font-size: 15px;
+        line-height: 1.5;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="popup-shell">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">LINX Automotivo</p>
+          <h1>Entrando no Jira</h1>
+        </div>
+      </section>
+
+      <section class="card">
+        <p id="status" role="status"></p>
+        <button type="button" id="retryButton" hidden>Tentar de novo</button>
+        <p class="helper-note">
+          A extensão abre um chamado do Salesforce para iniciar a sessão e
+          depois segue para a sua pesquisa.
+        </p>
+      </section>
+    </main>
+
+    <script src="config.js"></script>
+    <script src="login.js"></script>
+  </body>
+</html>

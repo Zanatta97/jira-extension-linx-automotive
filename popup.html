@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <title>Pesquisa JIRA</title>
+    <link rel="shortcut icon" href="icons/Linx_TOTVS_32.png" type="image/png" />
+    <meta charset="UTF-8" />
+    <style>
+      @import url("styles.css");
+    </style>
+  </head>
+  <body>
+    <main class="popup-shell">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">LINX Automotivo</p>
+          <h1>Pesquisa JIRA</h1>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="field-group">
+          <label for="autoInput">Número da AUTO</label>
+          <input type="number" id="autoInput" placeholder="Ex: 99999" />
+        </div>
+
+        <div class="field-divider"><span>ou</span></div>
+
+        <div class="field-group">
+          <label for="textoInput">Pesquisar Descrição</label>
+          <input
+            type="text"
+            id="textoInput"
+            placeholder="Ex: texto a pesquisar"
+          />
+        </div>
+
+        <p id="formError" class="field-error" role="alert" hidden></p>
+
+        <button id="btnPesquisar">Pesquisar no Jira</button>
+
+        <p id="status" class="helper-note" role="status"></p>
+
+        <div class="helper-row">
+          <p class="helper-note">
+            Use apenas um campo por vez. O login e o redirecionamento são
+            automáticos.
+          </p>
+          <span class="tooltip">
+            <button
+              type="button"
+              class="tooltip-button"
+              aria-label="Ajuda"
+              aria-describedby="helpTooltip"
+            >
+              ?
+            </button>
+            <span id="helpTooltip" class="tooltiptext" role="tooltip">
+              Para pesquisar, você precisa estar logado no Salesforce neste
+              navegador.
+            </span>
+          </span>
+        </div>
+      </section>
+    </main>
+
+    <script src="config.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
